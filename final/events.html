@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activities &amp; Events | Diamond Narita</title>
+    <meta name="description"
+        content="Explore Diamond Narita's upcoming and past football tournaments, Nepali movie screenings, and community aid programs in Narita, Japan.">
+    <meta name="author" content="Reeta Pun">
+    <meta property="og:title" content="Activities &amp; Events | Diamond Narita">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://reeta-maker.github.io/wdd231/final/images/projectlogo.webp">
+    <meta property="og:url" content="https://reeta-maker.github.io/wdd231/final/events.html">
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script type="module" src="scripts/events.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-bar">
+            <a href="index.html" class="brand">
+                <img src="images/projectlogo.webp" alt="Diamond Narita Crest Logo" width="56" height="56">
+                <div>
+                    <span class="brand-title">Diamond Narita</span>
+                    <span class="brand-sub">“We shine together” • Since 2021</span>
+                </div>
+            </a>
+            <button id="menu-toggle" type="button" aria-label="Toggle Navigation" aria-expanded="false">☰</button>
+        </div>
+        <nav aria-label="Primary Navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html" class="active" aria-current="page">Activities &amp; Events</a></li>
+                <li><a href="join.html">Join &amp; Support</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Community Activities &amp; Events</h1>
+        <p>Browse our football tournaments, Nepali film screenings, and local mutual aid programs in Narita. Filter by
+            category or save your favorite events for quick access.</p>
+
+        <div class="filter-bar" role="group" aria-label="Filter community activities">
+            <button type="button" class="filter-btn active" data-filter="All">All (16)</button>
+            <button type="button" class="filter-btn" data-filter="Football">Football</button>
+            <button type="button" class="filter-btn" data-filter="Movie Screening">Movie Screenings</button>
+            <button type="button" class="filter-btn" data-filter="Community Aid">Community Aid</button>
+            <button type="button" class="filter-btn" data-filter="Favorites">★ Saved</button>
+        </div>
+
+        <p id="event-count" aria-live="polite"></p>
+        <div id="events-grid" class="grid-cards"></div>
+    </main>
+
+    <dialog id="event-modal" aria-labelledby="modal-title">
+        <div class="modal-content" id="modal-body"></div>
+    </dialog>
+
+    <footer>
+        <p>&copy; <span id="current-year">2026</span> Diamond Narita • Narita, Chiba, Japan</p>
+        <div class="footer-links">
+            <a href="attributions.html">Attributions</a>
+            <a href="YOUR_VIDEO_URL_HERE" target="_blank" rel="noopener">Project Demo Video</a>
+        </div>
+    </footer>
+</body>
+
+</html>

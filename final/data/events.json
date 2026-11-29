@@ -1,0 +1,180 @@
+{
+    "events": [
+        {
+            "id": "dn-01",
+            "title": "Narita Friendship Futsal Cup 2026",
+            "category": "Football",
+            "date": "2026-12-13",
+            "location": "Nakadai Sports Park Futsal Court, Narita",
+            "status": "Upcoming",
+            "fee": "¥12,000 per team",
+            "organizer": "Diamond Narita Sports Committee",
+            "description": "Annual 5-a-side winter futsal tournament bringing together Nepali youth teams across Narita and Chiba Prefecture."
+        },
+        {
+            "id": "dn-02",
+            "title": "Nepali Blockbuster Night: Purna Bahadur Ko Sarangi",
+            "category": "Movie Screening",
+            "date": "2026-12-20",
+            "location": "Narita International Culture Hall (Small Hall)",
+            "status": "Upcoming",
+            "fee": "¥1,500 General / ¥1,000 Students",
+            "organizer": "Diamond Narita Cultural Wing",
+            "description": "Community screening with English subtitles followed by a social tea gathering for students and families."
+        },
+        {
+            "id": "dn-03",
+            "title": "Newcomer Orientation & Visa/City Hall Help Desk",
+            "category": "Community Aid",
+            "date": "2027-01-10",
+            "location": "Narita Civic Activity Center, Room 204",
+            "status": "Upcoming",
+            "fee": "Free",
+            "organizer": "Diamond Narita Support Team",
+            "description": "Bilingual Nepali-Japanese volunteers assist newly arrived students and workers with resident registration, health insurance, and banking."
+        },
+        {
+            "id": "dn-04",
+            "title": "Spring Dashain-Tihar Unity Football League",
+            "category": "Football",
+            "date": "2026-10-18",
+            "location": "Otane Park Ground, Narita",
+            "status": "Past",
+            "fee": "¥15,000 per team",
+            "organizer": "Diamond Narita Sports Committee",
+            "description": "12-team knockout tournament celebrating Nepali autumn festivals with trophies, medals, and community food stalls."
+        },
+        {
+            "id": "dn-05",
+            "title": "Chhakka Panja 5 Community Screening",
+            "category": "Movie Screening",
+            "date": "2026-09-27",
+            "location": "AEON Mall Narita Cinema Hall 4",
+            "status": "Past",
+            "fee": "¥1,800",
+            "organizer": "Diamond Narita Cultural Wing",
+            "description": "Sold-out weekend screening organized for Nepali families and workers in the Narita Airport area."
+        },
+        {
+            "id": "dn-06",
+            "title": "Winter Coat & Household Essentials Drive",
+            "category": "Community Aid",
+            "date": "2026-11-15",
+            "location": "Kozunomori Community Plaza, Narita",
+            "status": "Past",
+            "fee": "Free",
+            "organizer": "Diamond Narita Welfare Group",
+            "description": "Collected and distributed warm jackets, rice cookers, and winter bedding to 45 newly arrived Nepali students."
+        },
+        {
+            "id": "dn-07",
+            "title": "Narita vs. Chiba Friendly Challenge Match",
+            "category": "Football",
+            "date": "2027-02-07",
+            "location": "Sakura No Yama Sports Field, Narita",
+            "status": "Upcoming",
+            "fee": "Free for Spectators",
+            "organizer": "Diamond Narita FC",
+            "description": "Exhibition 11-a-side friendly match between Diamond Narita FC and Chiba United Nepali XI."
+        },
+        {
+            "id": "dn-08",
+            "title": "Nepali Classic Cinema & Momo Evening",
+            "category": "Movie Screening",
+            "date": "2027-02-21",
+            "location": "Narita Community Center Hall B",
+            "status": "Upcoming",
+            "fee": "¥1,200 (Includes Snacks)",
+            "organizer": "Diamond Narita Cultural Wing",
+            "description": "An evening of classic Nepali cinema paired with homemade momos prepared by local community volunteers."
+        },
+        {
+            "id": "dn-09",
+            "title": "Emergency Medical & Hospital Translation Workshop",
+            "category": "Community Aid",
+            "date": "2027-03-07",
+            "location": "Narita Red Cross Briefing Room",
+            "status": "Upcoming",
+            "fee": "Free",
+            "organizer": "Diamond Narita Support Team",
+            "description": "Practical session on navigating Japanese clinics, emergency numbers, and connecting with volunteer Nepali medical interpreters."
+        },
+        {
+            "id": "dn-10",
+            "title": "Diamond Narita 5th Anniversary Cup",
+            "category": "Football",
+            "date": "2026-07-19",
+            "location": "Nakadai Athletic Stadium, Narita",
+            "status": "Past",
+            "fee": "¥15,000 per team",
+            "organizer": "Diamond Narita Executive Board",
+            "description": "Flagship summer tournament marking five years since Diamond Narita's founding in 2021."
+        },
+        {
+            "id": "dn-11",
+            "title": "Jaari Cultural Film Showcase",
+            "category": "Movie Screening",
+            "date": "2026-06-14",
+            "location": "Narita International Culture Hall",
+            "status": "Past",
+            "fee": "¥1,500",
+            "organizer": "Diamond Narita Cultural Wing",
+            "description": "Special cultural screening highlighting Limbu traditions and eastern Nepali heritage."
+        },
+        {
+            "id": "dn-12",
+            "title": "Narita Airport Area Disaster Preparedness Drill",
+            "category": "Community Aid",
+            "date": "2026-05-24",
+            "location": "Narita City Disaster Prevention Center",
+            "status": "Past",
+            "fee": "Free",
+            "organizer": "Diamond Narita & Narita International Exchange",
+            "description": "Hands-on earthquake simulation and evacuation shelter orientation conducted in Nepali and Japanese."
+        },
+        {
+            "id": "dn-13",
+            "title": "Youth Sunday Morning Football Clinic",
+            "category": "Football",
+            "date": "2027-03-21",
+            "location": "Kozu Park Multipurpose Ground, Narita",
+            "status": "Upcoming",
+            "fee": "¥500",
+            "organizer": "Diamond Narita Youth Coaches",
+            "description": "Open fitness and skill-building session for Nepali youth and beginners looking to join the club squad."
+        },
+        {
+            "id": "dn-14",
+            "title": "Nepali New Year 2084 Cultural Film & Music",
+            "category": "Movie Screening",
+            "date": "2027-04-11",
+            "location": "Narita Sky Town Hall",
+            "status": "Upcoming",
+            "fee": "¥1,500",
+            "organizer": "Diamond Narita Cultural Wing",
+            "description": "Baisakh celebration featuring an inspiring Nepali feature film, live acoustic music, and New Year greetings."
+        },
+        {
+            "id": "dn-15",
+            "title": "Part-Time Job & Resume Guidance Clinic",
+            "category": "Community Aid",
+            "date": "2026-08-30",
+            "location": "Keisei Narita Station Community Lounge",
+            "status": "Past",
+            "fee": "Free",
+            "organizer": "Diamond Narita Student Mentors",
+            "description": "One-on-one help writing Japanese rirekisho resumes and preparing for hospitality and logistics interviews in Narita."
+        },
+        {
+            "id": "dn-16",
+            "title": "Autumn Charity 7-a-Side Football Tournament",
+            "category": "Football",
+            "date": "2026-04-19",
+            "location": "Otane Park Ground, Narita",
+            "status": "Past",
+            "fee": "¥10,000 per team",
+            "organizer": "Diamond Narita Sports & Welfare",
+            "description": "Fundraising tournament that raised emergency medical assistance funds for a local community member."
+        }
+    ]
+}

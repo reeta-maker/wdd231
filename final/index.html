@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Diamond Narita</title>
+    <meta name="description"
+        content="Diamond Narita is a Nepali community organization founded in 2021 in Narita, Japan, uniting residents through football, Nepali cinema, and local aid.">
+    <meta name="author" content="Reeta Pun">
+    <meta property="og:title" content="Home | Diamond Narita">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://reeta-maker.github.io/wdd231/final/images/projectlogo.webp">
+    <meta property="og:url" content="https://reeta-maker.github.io/wdd231/final/index.html">
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script type="module" src="scripts/home.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-bar">
+            <a href="index.html" class="brand">
+                <img src="images/projectlogo.webp" alt="Diamond Narita Crest Logo" width="56" height="56">
+                <div>
+                    <span class="brand-title">Diamond Narita</span>
+                    <span class="brand-sub">“We shine together” • Since 2021</span>
+                </div>
+            </a>
+            <button id="menu-toggle" type="button" aria-label="Toggle Navigation" aria-expanded="false">☰</button>
+        </div>
+        <nav aria-label="Primary Navigation">
+            <ul class="nav-links">
+                <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                <li><a href="events.html">Activities &amp; Events</a></li>
+                <li><a href="join.html">Join &amp; Support</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>We Shine Together</h1>
+            <p>Founded in 2021, Diamond Narita connects and supports Nepali students, workers, and families living in
+                Narita, Japan through local football tournaments, Nepali movie screenings, and mutual community aid.</p>
+            <a href="events.html" class="btn">Explore Upcoming Activities</a>
+        </section>
+
+        <section class="two-col">
+            <article class="card">
+                <h2>Our Story Since 2021</h2>
+                <img src="images/story-2021.webp" alt="Diamond Narita founding members gathering in Narita" width="800"
+                    height="500" loading="lazy" class="card-img">
+                <p>What began as a small group of friends gathering for weekend football in Narita has grown into an
+                    active community network. Today, Diamond Narita brings together dozens of volunteers, athletes, and
+                    families across Narita and Chiba Prefecture.</p>
+            </article>
+            <article class="card">
+                <h2>Our Mission &amp; Pillars</h2>
+                <img src="images/mission-pillars.webp"
+                    alt="Diamond Narita volunteers and community members working together in Narita" width="800"
+                    height="500" loading="lazy" class="card-img">
+                <ul>
+                    <li><strong>Sports &amp; Youth Unity:</strong> Organizing futsal and 11-a-side football tournaments
+                        that promote health and camaraderie.</li>
+                    <li><strong>Nepali Culture &amp; Cinema:</strong> Hosting community screenings of Nepali films so
+                        residents feel connected to home.</li>
+                    <li><strong>Local Mutual Aid:</strong> Assisting newcomers with city hall registration, medical
+                        interpretation, and emergency support.</li>
+                </ul>
+            </article>
+        </section>
+
+        <section class="highlights-section">
+            <h2>Our Three Core Activities in Action</h2>
+            <div class="grid-cards">
+                <figure class="card">
+                    <img src="images/futsal-game.webp" alt="Diamond Narita futsal tournament match in Narita"
+                        width="600" height="400" loading="lazy" class="card-img">
+                    <figcaption><strong>Futsal &amp; Football:</strong> Competitive leagues and friendly matches uniting
+                        Nepali youth across Chiba.</figcaption>
+                </figure>
+                <figure class="card">
+                    <img src="images/movie-screening.webp"
+                        alt="Nepali community movie screening organized by Diamond Narita" width="600" height="400"
+                        loading="lazy" class="card-img">
+                    <figcaption><strong>Nepali Movie Screenings:</strong> Bringing Nepali cinema, culture, and family
+                        gatherings to Narita.</figcaption>
+                </figure>
+                <figure class="card">
+                    <img src="images/community-aid.webp" alt="Diamond Narita volunteers assisting community members"
+                        width="600" height="400" loading="lazy" class="card-img">
+                    <figcaption><strong>Community Aid:</strong> Orientation help desks, winter essentials drives, and
+                        local peer support.</figcaption>
+                </figure>
+            </div>
+        </section>
+        <section>
+            <h2>Featured Upcoming Programs</h2>
+            <div id="featured-events" class="grid-cards"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="current-year">2026</span> Diamond Narita • Narita, Chiba, Japan</p>
+        <div class="footer-links">
+            <a href="attributions.html">Attributions</a>
+            <a href="YOUR_VIDEO_URL_HERE" target="_blank" rel="noopener">Project Demo Video</a>
+        </div>
+    </footer>
+</body>
+
+</html>
