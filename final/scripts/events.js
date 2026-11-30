@@ -8,7 +8,6 @@ const filterButtons = document.querySelectorAll('.filter-btn');
 const eventCountEl = document.querySelector('#event-count');
 const modal = document.querySelector('#event-modal');
 const modalBody = document.querySelector('#modal-body');
-const closeModalBtn = document.querySelector('#close-modal');
 
 let allEvents = [];
 let currentFilter = 'All';
@@ -21,17 +20,13 @@ function getEventImage(event) {
             alt: `${event.title} - ${event.category}`
         };
     }
-    if (categoryFallback(event.category) === 'Football') {
+    if (event.category === 'Football') {
         return { src: 'images/futsal-game.webp', alt: `${event.title} - Football event` };
     }
     if (event.category === 'Movie Screening') {
         return { src: 'images/movie-screening.webp', alt: `${event.title} - Movie screening` };
     }
     return { src: 'images/community-aid.webp', alt: `${event.title} - Community aid activity` };
-}
-
-function categoryFallback(category) {
-    return category;
 }
 
 function getFavorites() {
@@ -43,10 +38,11 @@ function getFavorites() {
 }
 
 function toggleFavorite(eventId) {
+    const idStr = String(eventId);
     const favorites = getFavorites();
-    const index = favorites.indexOf(eventId);
+    const index = favorites.indexOf(idStr);
     if (index === -1) {
-        favorites.push(eventId);
+        favorites.push(idStr);
     } else {
         favorites.splice(index, 1);
     }
@@ -85,7 +81,8 @@ function renderEvents(eventsList) {
     }
 
     eventsContainer.innerHTML = eventsList.map(event => {
-        const isSaved = favorites.includes(event.id);
+        const idStr = String(event.id);
+        const isSaved = favorites.includes(idStr);
         const img = getEventImage(event);
         return `
             <article class="card">
@@ -98,8 +95,8 @@ function renderEvents(eventsList) {
                     <p><strong>Fee:</strong> ${event.fee}</p>
                 </div>
                 <div class="card-actions">
-                    <button type="button" class="btn btn-secondary details-btn" data-id="${event.id}">Details</button>
-                    <button type="button" class="fav-btn ${isSaved ? 'saved' : ''}" data-id="${event.id}" aria-pressed="${isSaved}">
+                    <button type="button" class="btn btn-secondary details-btn" data-id="${idStr}">Details</button>
+                    <button type="button" class="fav-btn ${isSaved ? 'saved' : ''}" data-id="${idStr}" aria-pressed="${isSaved}">
                         ${isSaved ? '★ Saved' : '☆ Save'}
                     </button>
                 </div>
@@ -109,7 +106,7 @@ function renderEvents(eventsList) {
 
     eventsContainer.querySelectorAll('.details-btn').forEach(btn => {
         btn.addEventListener('click', () => {
-            const selected = allEvents.find(item => item.id === btn.dataset.id);
+            const selected = allEvents.find(item => String(item.id) === btn.dataset.id);
             if (selected) openEventModal(selected);
         });
     });
@@ -125,7 +122,7 @@ function applyFilter(category) {
 
     let filtered = allEvents;
     if (category === 'Favorites') {
-        filtered = allEvents.filter(event => favorites.includes(event.id));
+        filtered = allEvents.filter(event => favorites.includes(String(event.id)));
     } else if (category !== 'All') {
         filtered = allEvents.filter(event => event.category === category);
     }
@@ -134,6 +131,8 @@ function applyFilter(category) {
 }
 
 async function fetchEvents() {
+    if (!eventsContainer) return;
+
     try {
         const response = await fetch(EVENTS_URL);
         if (!response.ok) {
@@ -155,10 +154,6 @@ filterButtons.forEach(button => {
         applyFilter(button.dataset.filter);
     });
 });
-
-if (closeModalBtn) {
-    closeModalBtn.addEventListener('click', () => modal.close());
-}
 
 if (modal) {
     modal.addEventListener('click', (e) => {

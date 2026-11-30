@@ -3,6 +3,8 @@ import './main.js';
 const featuredContainer = document.querySelector('#featured-events');
 
 async function loadFeaturedEvents() {
+    if (!featuredContainer) return;
+
     try {
         const response = await fetch('data/events.json');
         if (!response.ok) throw new Error(`HTTP error: ${response.status}`);

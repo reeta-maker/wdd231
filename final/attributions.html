@@ -7,23 +7,65 @@
     <title>Attributions | Diamond Narita</title>
     <meta name="description" content="Content and media attributions for the Diamond Narita WDD 231 website project.">
     <meta name="author" content="Reeta Pun">
+    <meta property="og:title" content="Attributions | Diamond Narita">
+    <meta property="og:description"
+        content="Content and media attributions for the Diamond Narita WDD 231 website project.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://reeta-maker.github.io/wdd231/final/images/og-banner.webp">
+    <meta property="og:url" content="https://reeta-maker.github.io/wdd231/final/attributions.html">
     <link rel="icon" href="images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/larger.css">
 </head>
 
 <body>
+    <header>
+        <div class="header-bar">
+            <a href="index.html" class="brand">
+                <img src="images/projectlogo.webp" alt="" width="56" height="56">
+                <div>
+                    <span class="brand-title">Diamond Narita</span>
+                    <span class="brand-sub">“We shine together” • Since 2021</span>
+                </div>
+            </a>
+            <button id="menu-toggle" type="button" aria-label="Toggle Navigation" aria-expanded="false">☰</button>
+        </div>
+        <nav aria-label="Primary Navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html">Activities &amp; Events</a></li>
+                <li><a href="join.html">Join &amp; Support</a></li>
+            </ul>
+        </nav>
+    </header>
+
     <main>
-        <h1>Resource Attributions</h1>
-        <ul>
-            <li>Diamond Narita crest logo and event details provided by Diamond Narita Community Organization (Narita,
-                Japan).</li>
-            <li>Community event photos sourced from the official Diamond Narita Facebook page.</li>
-            <li>Additional event photos taken by Reeta Pun.</li>
-        </ul>
-        <li>Typography provided by <a href="https://fonts.google.com/" target="_blank" rel="noopener">Google
-                Fonts</a> (Montserrat &amp; Open Sans).</li>
-        </ul>
-        <p><a href="index.html">Back to Home</a></p>
+        <section class="card">
+            <h1>Resource Attributions</h1>
+            <ul>
+                <li>Diamond Narita crest logo and event details provided by Diamond Narita Community Organization
+                    (Narita, Japan).</li>
+                <li>Community event photos sourced from the official Diamond Narita Facebook page.</li>
+                <li>Additional event photos taken by Reeta Pun.</li>
+                <li>Typography provided by <a href="https://fonts.google.com/" target="_blank" rel="noopener">Google
+                        Fonts</a> (Montserrat &amp; Open Sans).</li>
+            </ul>
+            <p><a href="index.html" class="btn">Back to Home</a></p>
+        </section>
     </main>
+
+    <footer>
+        <p>&copy; <span id="current-year">2026</span> Diamond Narita • Narita, Chiba, Japan</p>
+        <div class="footer-links">
+            <a href="attributions.html" class="active" aria-current="page">Attributions</a>
+            <a href="YOUR_VIDEO_URL_HERE" target="_blank" rel="noopener">Project Demo Video</a>
+        </div>
+    </footer>
 </body>
 
 </html>
